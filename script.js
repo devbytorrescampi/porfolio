@@ -4,16 +4,18 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // Menú móvil
 const toggle = document.querySelector('.nav-toggle');
 const nav = document.getElementById('nav');
+const labelOpen = toggle.dataset.labelOpen || 'Abrir menú';
+const labelClose = toggle.dataset.labelClose || 'Cerrar menú';
 toggle.addEventListener('click', () => {
   const open = toggle.getAttribute('aria-expanded') === 'true';
   toggle.setAttribute('aria-expanded', String(!open));
-  toggle.setAttribute('aria-label', open ? 'Abrir menú' : 'Cerrar menú');
+  toggle.setAttribute('aria-label', open ? labelOpen : labelClose);
   document.body.classList.toggle('nav-open', !open);
 });
 nav.addEventListener('click', (e) => {
   if (e.target.closest('a')) {
     toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Abrir menú');
+    toggle.setAttribute('aria-label', labelOpen);
     document.body.classList.remove('nav-open');
   }
 });

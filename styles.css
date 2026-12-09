@@ -142,6 +142,16 @@ ul, ol { list-style: none; }
 }
 .nav a:hover { color: var(--ink); background: var(--paper); }
 .nav a.is-active { color: var(--blue); }
+.nav a.lang {
+  margin-left: 8px;
+  padding: 6px 10px;
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--blue);
+  border: 1px solid var(--line);
+}
+.nav a.lang:hover { border-color: var(--blue); background: var(--blue-soft); }
 .nav a.nav-cta {
   margin-left: 8px;
   color: var(--white);
@@ -797,6 +807,7 @@ ul, ol { list-style: none; }
   .nav-open .nav { opacity: 1; transform: none; visibility: visible; }
   .nav a { padding: 12px 14px; font-size: 1.0625rem; }
   .nav a.nav-cta { margin: 8px 0 0; text-align: center; }
+  .nav a.lang { margin: 6px 0 0 14px; align-self: flex-start; padding: 6px 12px; }
 }
 
 @media (max-width: 720px) {

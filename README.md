@@ -3,7 +3,8 @@
 Sitio estático (HTML + CSS + JS, sin build).
 
 ```
-index.html   contenido
+index.html   contenido en español (/)
+en/index.html  versión en inglés (/en/)
 styles.css   estilos
 script.js    menú móvil y navegación activa
 favicon.svg  ícono
