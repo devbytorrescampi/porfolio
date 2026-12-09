@@ -241,7 +241,7 @@ ul, ol { list-style: none; }
 
 .hero {
   position: relative;
-  padding: clamp(56px, 9vw, 112px) 0 clamp(64px, 9vw, 120px);
+  padding: clamp(32px, 4.5vw, 64px) 0 clamp(64px, 8vw, 104px);
   background-color: var(--white);
   background-image:
     linear-gradient(var(--grid) 1px, transparent 1px),
